@@ -1,0 +1,31 @@
+ .Search {
+     display: flex;
+     gap: 1rem;
+     flex: 1;
+     background-color: var(--bg-card-secondary);
+     padding: 0 1.15rem;
+     border-radius: 12px;
+ }
+
+ .Search #SearchInput {
+     flex: 1;
+     background-color: transparent;
+ }
+
+ .Search #SearchInput:focus {
+     background-color: transparent;
+     border: none;
+     outline: none;
+ }
+
+ .Search #SearchInput:focus-visible {
+     background-color: transparent;
+     border: none;
+     outline: none;
+ }
+
+ .Search .icon {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }

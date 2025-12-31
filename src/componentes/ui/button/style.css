@@ -1,0 +1,110 @@
+.btn {
+    background-color: var(--bg-btn-primary);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    border-radius: 7.5px;
+    cursor: pointer;
+}
+
+.btn .spanBtn {
+    display: flex;
+    align-items: center;
+}
+
+.btn-left .spanBtn, .btn-left {
+    justify-content: left;
+}
+
+.btn-right .spanBtn, .btn-right {
+    justify-content: right;
+}
+
+.btn-center .spanBtn, .btn-center {
+    justify-content: center;
+}
+
+.btn-null .spanBtn{
+    gap: 1rem;
+    padding: 0;
+    margin: 0;
+}
+
+.btn-md .spanBtn{
+    gap: 1rem;
+    padding: .7rem .8rem;
+}
+
+.btn-gd .spanBtn{
+    padding: .9rem 0;
+    width: 22rem;
+    font-weight: 500;
+    gap: 1.5rem;
+    font-size: 1.15rem;
+}
+
+/* statico, para aproveitar o onclick ainda com o css do btn*/
+.btn-static {
+    background-color: transparent;
+}
+
+.btn-static:hover {
+    background-color: transparent;
+}
+
+/* capsula, para envolver algo como btn, mas sem o css */
+.btn-capsula {
+    width: 100%;
+    background-color: transparent;
+}
+
+.btn-capsula:hover {
+    background-color: transparent;
+}
+
+.btn-capsula .spanBtn{
+    gap: 0;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+
+
+
+
+
+.bntSideBar input{
+    display: none;
+}
+
+.bntSideBar {
+    width: 90%;
+    gap: .25rem;
+    border-radius: 7.5px;
+    justify-content: left;
+    background-color: transparent;
+}
+
+
+
+.bntSideBar, .bntSideBar .spanBtn {
+    transition: ease-in-out .17s;
+    font-weight: 400;
+}
+
+.bntSideBar .spanBtn {
+    gap: .75rem;
+    padding: .7rem .8rem;
+}
+
+.bntSideBar:has(input:checked) {
+    background-color: var(--bg-btn-primaty-hover);
+}
+
+.bntSideBar:has(input:checked) .spanBtn {
+    color: var(--accent-primary);
+}
+
+
+

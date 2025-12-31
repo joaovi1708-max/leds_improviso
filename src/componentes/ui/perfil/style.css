@@ -1,0 +1,22 @@
+.perfil {
+    display: flex;
+    width: 85%;
+}
+
+.perfil .contentPerfil {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: .7rem .3rem;
+    width: 100%;
+}
+
+.perfil .contentImgPerfil {
+    display: flex;
+    align-items: center;
+}
+
+.perfil .infoPerfil {
+    display: flex;
+    flex-direction: column;
+}

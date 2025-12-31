@@ -1,0 +1,61 @@
+.sideBar {
+    display: flex;
+    width: 16%;
+    height: 100%;
+    border-right: solid 2px var(--border-color);
+    background-color: var(--bg-secondary);
+}
+
+.sideBar .content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.sideBar .subPart {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+.sideBar .logotipo {
+    padding: 1rem 0;
+    padding-left: 1rem;
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+}
+
+.sideBar .contentImg {
+    width: 3.25rem;
+    height: 3.25rem;
+    border-radius: 100%;
+    background-image: url("../../../assets/logo.png");
+    background-size: cover;
+    background-position: center;
+}
+
+
+.sideBar .menuList {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.sideBar .menuList li {
+    display: flex;
+    justify-content: center;
+}
+
+.sideBar .inferior {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 1rem;
+    gap: .25rem;
+}
+
+.sideBar .inferior li{
+    width: 90%;
+}

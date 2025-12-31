@@ -1,0 +1,37 @@
+.radio {
+    display: flex;
+    align-items: center;
+    width: 90%;
+    gap: .25rem;
+    border-radius: 7.5px;
+    background-color: transparent;
+    cursor: pointer;
+    border-radius: 7.5px;
+    text-align: center;
+}
+
+.radio input {
+    display: none;
+}
+
+.radio,
+.radio .span {
+    transition: ease-in-out .17s;
+    font-weight: 400;
+}
+
+.radio .span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem;
+    padding: .7rem .8rem;
+}
+
+.radio:has(input:checked) {
+    background-color: var(--bg-btn-primaty-hover);
+}
+
+.radio:has(input:checked) .span {
+    color: var(--accent-primary);
+}

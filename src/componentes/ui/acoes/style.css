@@ -1,0 +1,10 @@
+.actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.actions Button {
+    width: auto;
+    padding: .25rem;
+}

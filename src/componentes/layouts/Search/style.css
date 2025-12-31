@@ -1,0 +1,24 @@
+.search {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.search .searchContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search .contentInput {
+    display: flex;
+    width: 65%;
+    height: 80%;
+    min-height: 2.5rem;
+}
+
+.search .filtros {
+    display: flex;
+    gap: .75rem;
+  align-items: flex-start;
+}

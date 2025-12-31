@@ -1,0 +1,66 @@
+.test {
+    background-color: var(--bg-card-primary);
+    border: var(--border);
+    display: flex;
+    flex-direction: column;
+    border-radius: .25rem;
+    padding: 1.5rem 1rem;
+    min-width: 15rem;
+}
+
+.test .content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.75rem;
+    width: 100%;
+}
+
+.test .inputs {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    gap: 1.5rem;
+}
+
+.test .color, .test .rangeLabel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 2rem;
+}
+
+.test .info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 30%;
+}
+
+.test .inputRange {
+    flex: 1;
+}
+
+.test  .menuList {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: .5rem;
+    width: 100%;
+}
+
+.test  .menuList .iten {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.test .consoleDiv .mensagem{
+    background-color: var(--bg-card-secondary);
+}

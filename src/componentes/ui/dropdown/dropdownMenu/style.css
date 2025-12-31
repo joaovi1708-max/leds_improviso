@@ -1,0 +1,19 @@
+.dropdown-menu {
+    position: absolute;
+    top: 1.5rem;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    overflow-y: hidden;
+    height: 0;
+    width: 100%;
+    transition: all .35s ease-in-out;
+    background-color: var(--bg-card-secondary);
+    border-radius: 7.5px;
+}
+
+.dropdown-menu-aberto {
+    height: 10rem;
+    padding: .75rem 0;
+}

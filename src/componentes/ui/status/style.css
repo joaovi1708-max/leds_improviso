@@ -1,0 +1,48 @@
+.status {
+    display: flex;
+    align-items: center;
+    border-radius: 7.5rem;
+}
+
+.statusContent {
+    display: flex;
+    align-items: center;
+    border-radius: 7.5rem;
+    padding: 0.35rem 1rem;
+    gap: .5rem;
+}
+
+.bullet {
+  width: .35rem;
+  height: .35rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+
+.status .good {
+    background-color: var(--status-good);
+    color: var(--status-good-color);
+}
+
+.status .good .bullet {
+    background-color: var(--status-good-color);
+}
+
+.status .medium {
+    background-color: var(--status-medium);
+    color: var(--status-medium-color);
+}
+
+.status .medium .bullet {
+    background-color: var(--status-medium-color);
+}
+
+.status .bad {
+    background-color: var(--status-bad);
+    color: var(--status-bad-color);
+}
+
+.status .bad .bullet {
+    background-color: var(--status-bad-color);
+}

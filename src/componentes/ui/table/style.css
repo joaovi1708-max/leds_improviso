@@ -1,0 +1,39 @@
+.wrapper {
+    border-radius: 10px;
+    width: 100%;
+    max-width: 90rem;
+    border: solid 1.75px var(--border-color);
+    overflow: hidden;
+}
+
+.table {
+    background-color: var(--bg-card-primary);
+    width: 100%;
+    border-spacing: 0;
+}
+
+.thead {
+    background-color: var(--bg-card-secondary);
+}
+
+.cellHead,
+.cell {
+    padding: 1.1rem  0;
+    vertical-align: middle;
+    text-align: left;
+    border-bottom: solid 1.75px var(--border-color);
+}
+
+.cellHead {
+    padding: 1.15rem 0;
+}
+
+.linha>.cellHead:first-child,
+.linha>.cell:first-child {
+    padding-left: 2.5rem;
+}
+
+.linha>.cellHead:last-child,
+.linha>.cell:last-child {
+    padding-right: 2.5rem;
+}
